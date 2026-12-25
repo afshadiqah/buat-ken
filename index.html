@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Untuk My mine ken😼</title>
+<title>Untuk My mine ken</title>
 <style>
   body { margin:0; font-family:'Segoe UI', sans-serif; background: linear-gradient(180deg, #7a0c0c 0%, #c1272d 45%, #ff6b6b 100%); color:#fff; text-align:center; padding:20px; }
   .snow { position:fixed; top:-20px; color:white; font-size:20px; animation:fall linear infinite; z-index:0; opacity:0.95; pointer-events:none; }
   @keyframes fall { to { transform:translateY(115vh) rotate(360deg); } }
-  .card { position:relative; z-index:2; background:white; color:#333; max-width:480px; margin:20px auto; padding:28px 22px; border-radius:28px; border:4px solid #ffcc00; box-shadow:0 15px 40px rgba(0,0,0,0.45); }
+  .card { position:relative; z-index:2; background:white; color:#333; max-width:520px; margin:20px auto; padding:28px 22px; border-radius:28px; border:4px solid #ffcc00; box-shadow:0 15px 40px rgba(0,0,0,0.45); }
   h1 { color:#c1272d; font-size:28px; }
   .highlight { background:#ffe4ef; padding:12px; border-radius:15px; font-weight:bold; color:#c1272d; }
   .gallery { margin:15px 0; }
   .main-foto { width:100%; height:260px; object-fit:cover; border-radius:18px; border:3px solid #ffcc00; }
   .grid { display:flex; gap:8px; margin-top:8px; }
   .grid img { width:33.3%; height:110px; object-fit:cover; border-radius:12px; border:2px solid #ffcc00; }
-  .gifts { display:flex; gap:12px; justify-content:center; margin-top:20px; }
-  .gift { flex:1; background:#0b2a4a; color:white; border-radius:18px; padding:22px 5px; cursor:pointer; border:3px solid #ffcc00; }
+  .gifts { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:20px; }
+  .gift { width:30%; min-width:110px; background:#0b2a4a; color:white; border-radius:18px; padding:22px 5px; cursor:pointer; border:3px solid #ffcc00; }
   .gift.locked { opacity:0.35; pointer-events:none; filter:grayscale(1); }
   .gift.opened { background:#0b6e4f; }
   #result { display:none; margin-top:20px; background:#0b6e4f; color:white; padding:16px; border-radius:15px; font-weight:bold; }
@@ -24,26 +24,24 @@
 </style>
 </head>
 <body>
-<span class="snow" style="left:10%; animation-duration:6s;">❄️</span>
-<span class="snow" style="left:30%; animation-duration:8s;">❄️</span>
-<span class="snow" style="left:50%; animation-duration:7s;">✨</span>
-<span class="snow" style="left:70%; animation-duration:6s;">❄️</span>
-<span class="snow" style="left:90%; animation-duration:8s;">❄️</span>
+<span class="snow" style="left:10%; animation-duration:6s;">*</span>
+<span class="snow" style="left:30%; animation-duration:8s;">*</span>
+<span class="snow" style="left:50%; animation-duration:7s;">*</span>
+<span class="snow" style="left:70%; animation-duration:6s;">*</span>
+<span class="snow" style="left:90%; animation-duration:8s;">*</span>
 
 <div class="card" id="card1">
-  <div style="font-size:30px;">✨🎄✨</div>
+  <div style="font-size:14px; letter-spacing:3px; font-weight:bold; color:#c1272d;">MERRY CHRISTMAS</div>
   <div style="font-size:50px;">🎄</div>
   <h1>Teruntuk yang Spesial, R</h1>
   <p style="color:#888;">eh maksudnya... sayangku wowii alias ken hehehe</p>
-  <p>Hai my wowiii✨,</p>
-  <p>Selamat menikmati akhir tahun yang seru ya! 🎅</p>
+  <p>Hai my wowiii,</p>
+  <p>Selamat menikmati akhir tahun yang seru ya!</p>
   <p>Aku bikin web kecil ini bukan cuma buat ngucapin liburan, tapi karena aku pengen kamu tau...</p>
   <div class="highlight">Kamu itu berharga, dan istimewa banget buat aku.</div>
 
-  <!-- GALERI 4 FOTO -->
   <div class="gallery">
-    <p style="font-weight:bold; color:#c1272d;">📸 photo avatar favorit mu 📸</p>
-    <!-- FOTO UTAMA = foto love -->
+    <p style="font-weight:bold; color:#c1272d;">photo avatar favorit mu</p>
     <img class="main-foto" src="foto2.jpg">
     <div class="grid">
       <img src="foto1.jpg">
@@ -55,33 +53,68 @@
 
   <p>Selama perjalanan kita sejauh ini, aku tau aku banyak salah kata, salah sikap, yang mungkin tanpa sadar bikin kamu sakit hati.</p>
   <p>Dari hati aku yang paling dalam, <b>maaf ya sayang.</b> Makasih udah tetep sabar dan tetep ada sampai sekarang.</p>
-  <p>Sebagai reward akhir tahun buat kamu, aku siapin <b>3 Kado Misteri.</b> Kamu cuma boleh pilih SATU ya!</p>
-  <button onclick="showGifts()">🎁 Buka Kadonya 🎁</button>
+  <p>Sebagai reward akhir tahun buat kamu, aku siapin <b>5 Kado Misteri.</b> Kamu cuma boleh pilih SATU ya!</p>
+  <button onclick="showGifts()">Buka Kadonya</button>
   <p style="font-size:13px; color:#aaa;">- dari Rynel -</p>
 </div>
 
 <div class="card" id="card2" style="display:none;">
-  <div style="font-size:40px;">🎅🎁</div>
-  <h1>Pilih Satu yaa! (≡^∇^≡)</h1>
-  <p>Jangan ngintip! Pilih pakai feeling kamu aja.</p>
-  <div class="gifts">
-    <div class="gift" onclick="pilih(this, 'FROZEN')"><div style="font-size:35px;">?</div><b>KADO 1</b><br><small>Misteri</small></div>
-    <div class="gift" onclick="pilih(this, 'MIXUE')"><div style="font-size:35px;">?</div><b>KADO 2</b><br><small>Misteri</small></div>
-    <div class="gift" onclick="pilih(this, 'KEBAB')"><div style="font-size:35px;">?</div><b>KADO 3</b><br><small>Misteri</small></div>
-  </div>
+  <h1>Pilih Satu yaa!</h1>
+  <p>Jangan ngintip! Pilih pakai feeling kamu aja. Kalau udah pilih, nggak bisa diulang!</p>
+  <div class="gifts" id="giftContainer"></div>
   <div id="result"></div>
-  <p id="note" style="display:none; font-size:13px;">Screenshot ini terus kirim ke Rynel ya! 💌</p>
+  <p id="note" style="display:none; font-size:13px;">Screenshot ini terus kirim ke Rynel ya!</p>
 </div>
 
 <script>
-function showGifts(){ document.getElementById('card1').style.display='none'; document.getElementById('card2').style.display='block'; }
+const hadiahList = [
+  { id:'MIXUE', judul:'KAMU DAPET MIXUE!', pesan:'Jajan Mixue, aku traktir ya!' },
+  { id:'MARTABAK', judul:'KAMU DAPET MARTABAK!', pesan:'Martabak manis / telor terenak di Bogor Timur, langsung aku kirim!' },
+  { id:'FROZEN', judul:'KAMU DAPET FROZEN SEAFOOD SIAP BAKAR!', pesan:'Jangan lupa pap bakar-bakarannya ya biar aku ikut senang dari jauh!' },
+  { id:'KEBAB', judul:'KAMU DAPET KEBAB!', pesan:'Kebab terenak di Bogor Timur langsung aku kirim!' },
+  { id:'GACOAN', judul:'KAMU DAPET MIE GACOAN!', pesan:'Mie Gacoan level pedes favorit kamu, langsung aku traktir! Jangan lupa pap ya!' }
+];
+
+function showGifts(){
+  document.getElementById('card1').style.display='none';
+  document.getElementById('card2').style.display='block';
+  const sudahPilih = localStorage.getItem('ken_sudah_pilih');
+  if(sudahPilih){
+    tampilkanHasil(sudahPilih, true);
+    return;
+  }
+  buatKadoAcak();
+}
+
+function buatKadoAcak(){
+  let acak = [...hadiahList].sort(()=> Math.random() - 0.5);
+  let container = document.getElementById('giftContainer');
+  container.innerHTML = '';
+  acak.forEach((h, i)=>{
+    let div = document.createElement('div');
+    div.className = 'gift';
+    div.innerHTML = '<div style="font-size:35px;">?</div><b>KADO '+(i+1)+'</b><br><small>Misteri</small>';
+    div.onclick = ()=> pilih(div, h.id);
+    container.appendChild(div);
+  });
+}
+
 function pilih(el, tipe){
+  localStorage.setItem('ken_sudah_pilih', tipe);
+  tampilkanHasil(tipe, false);
   document.querySelectorAll('.gift').forEach(g=>{ if(g!==el) g.classList.add('locked'); });
   el.classList.add('opened');
-  let r=document.getElementById('result'); r.style.display='block'; document.getElementById('note').style.display='block';
-  if(tipe==='FROZEN') r.innerHTML="🦐 KAMU DAPET FROZEN SEAFOOD SIAP BAKAR! 🦐<br><span style='font-weight:normal; font-size:14px;'>jangan lupa pap bakar-bakarannya ya biar aku ikut senang dari jauh(>.<)/!</span>";
-  else if(tipe==='MIXUE') r.innerHTML="🍦 KAMU DAPET MIXUE! 🍦<br><span style='font-weight:normal; font-size:14px;'>jajan Mixue, aku traktir ya(>.<)/</span>";
-  else r.innerHTML="🌯 KAMU DAPET KEBAB! 🌯<br><span style='font-weight:normal; font-size:14px;'>Kebab terenak di Bogor Timur langsung aku kirim(>.<)/</span>";
+}
+
+function tampilkanHasil(tipe, dariMemori){
+  let data = hadiahList.find(h=>h.id===tipe);
+  if(dariMemori){
+    document.getElementById('giftContainer').innerHTML = '<p style="color:#c1272d; font-weight:bold;">Kamu udah pilih loh, nggak bisa ganti lagi ya! Hehehe</p>';
+  }
+  let r = document.getElementById('result');
+  r.style.display='block';
+  document.getElementById('note').style.display='block';
+  r.innerHTML = data.judul + '<br><span style="font-weight:normal; font-size:14px;">'+data.pesan+'</span>';
 }
 </script>
 </body>
